@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hover Buttons Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      padding: 12px 24px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    /* Hover effects */
+    .btn-scale:hover {
+      transform: scale(1.1);
+    }
+
+    .btn-color {
+      background: #007bff;
+      color: white;
+    }
+    .btn-color:hover {
+      background: #0056b3;
+    }
+
+    .btn-shadow {
+      background: #28a745;
+      color: white;
+    }
+    .btn-shadow:hover {
+      box-shadow: 0 8px 20px rgba(40, 167, 69, 0.6);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #dc3545;
+      border: 2px solid #dc3545;
+    }
+    .btn-outline:hover {
+      background: #dc3545;
+      color: white;
+    }
+
+    .btn-rotate {
+      background: #ffc107;
+    }
+    .btn-rotate:hover {
+      transform: rotate(-3deg);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Hover Button Effects</h1>
+
+    <button class="btn btn-scale">Scale Hover</button>
+    <button class="btn btn-color">Color Change</button>
+    <button class="btn btn-shadow">Shadow Effect</button>
+    <button class="btn btn-outline">Outline Fill</button>
+    <button class="btn btn-rotate">Rotate Hover</button>
+  </div>
+</body>
+</html>
